@@ -1,0 +1,18 @@
+"black_white": 2.00,      # PHP 2.00 per page
+"colored": 5.00,          # PHP 5.00 per page
+"photo_paper": 20.00      # PHP 20.00 per page
+
+View All Orders:
+python client.py view
+
+Search for Order:
+python client.py search D556C8F1 (ang order id)
+
+Create Order:
+python client.py order Sandra colored 3 3 (name sa client, print type, pages, quantity)
+
+View Printing Statistics:
+python client.py stats
+
+Complete an Order:
+python client.py complete_order 4D938AD8 (ang order id)
